@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/arsenemdev/arsenemdev/blob/main/banner-github-profile.png?raw=true" alt="Bannière du profil GitHub d'Arsène Michel Adja" />
+</p>
+
 # 👨‍⚖️ Arsène Michel Adja
 
 ### Droit • Intelligence artificielle • Développement web
